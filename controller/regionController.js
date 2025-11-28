@@ -1,5 +1,5 @@
 const { Region } = require("../models");
-const { validateRegion } = require("../validations/RegionValidation");
+const { validateRegion } = require("../validations/regionValidation");
 const { Op } = require("sequelize");
 
 
